@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mostrar y ocultar una imagen</title>
+</head>
+<body>
+<img src="img/MH.jpg" alt="Imagen de ejemplo" id="miImagen">
+<br>
+<button onclick="mostrarOcultar()">Mostrar / Ocultar</button>
+
+    <script>
+    function mostrarOcultar() {
+    let img = document.querySelector("#miImagen");
+    if (img.style.display === "none") {
+     img.style.display = "block";
+    } else {
+    img.style.display = "none";
+    }
+    }
+    </script>
+
+    <p><a href="index.html">Volver al inicio</a></p>
+</body>
+</html>
